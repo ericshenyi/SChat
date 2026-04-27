@@ -1,0 +1,7 @@
+Alice: We need to finalize the onboarding flow this week.
+Bob: I agree, let's go with the simplified 3-screen version.
+Alice: Great, decided. Bob, can you update the mockups by Friday?
+
+Bob: Yes, I'll update mockups by Friday.
+Cara: I'll prepare user-test questions by 04/30.
+Alice: Next step: schedule a review meeting after mockups are done.
